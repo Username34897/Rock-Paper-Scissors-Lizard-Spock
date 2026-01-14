@@ -1,10 +1,14 @@
+#This makes random numbers possible
 import random
+#This makes it able for you to imput a hand
 hand = input("Which do you pick? (Rock, Paper, Scissors, Lizard, Spock) ")
 print(hand)
+#This is what the bot can choose
 botList = ['Rock', 'Paper', 'Scissors', 'Lizard', 'Spock']
+#This makes a bot choose a random hand
 botHand = random.choice(botList)
 print(botHand)
-
+#All this code makes sure that either you or the bot win depending on both of your choices
 if botHand == "Rock" and hand == "Rock":
     print("Tie")
 elif botHand == "Paper" and hand == "Paper":
